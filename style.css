@@ -1,0 +1,66 @@
+body {
+  font-family: "Hind", sans-serif;
+  background-color: #f0f7ff;
+  scroll-behavior: smooth;
+  background-image: radial-gradient(#3b82f610 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.accent-font {
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+}
+
+.orange-button {
+  background-color: #f97316;
+  transition: all 0.3s ease;
+}
+
+.orange-button:hover {
+  background-color: #ea580c;
+  transform: translateY(-2px);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 4px solid #f97316;
+}
+
+.photo-frame {
+  border: 8px solid white;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.photo-frame:hover {
+  transform: rotate(2deg) scale(1.02);
+  border-color: #f97316;
+}
+
+.floating {
+  animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.heart-bg {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.1;
+  z-index: 0;
+}
